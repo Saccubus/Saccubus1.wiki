@@ -14,5 +14,5 @@
 
 ### 動画(テスト)
 
-![1.65.3.3新機能](http://is.gd/9JbzBj)
+[1.65.3.3新機能](http://is.gd/9JbzBj)
 [1.65.3.3 新機能デモ](http://is.gd/Cjctqz) 
