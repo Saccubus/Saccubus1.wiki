@@ -4,13 +4,13 @@
     Windows XP/7/8/8.1/10 desktop　（多分Vistaも動くはず）
 
 ### ●対応Javaバージョン
- Javaランタイム Java8 JRE8 または JDK1.8が必要です。
- 　最近アップデートしていない場合は必ず更新して下さい。  
+ Javaランタイム Java8 JRE8 または JDK1.8が必要です。  
+  最近アップデートしていない場合は必ず更新して下さい。  
   Java7 - JRE7 と JDK1.7はPublicUpdate終了のため非推奨。  
   JRE6 JDK1.6 JRE5 JDK1.5はテストしていません。  
-  　<http://java.com/ja/>
- 　からインストールして下さい。通常は32bit版です。
- 　64bit版をダウンロードするには説明を読んで従って下さい。
+  　<http://java.com/ja/>  
+  からインストールして下さい。通常は32bit版です。  
+  64bit版をダウンロードするには説明を読んで従って下さい。
 
 ### ◆Javaのパスの設定(参考)
 　auto.batやdebug.batを実行するにはjava.exeがPathに設定されていることが必要です。  
