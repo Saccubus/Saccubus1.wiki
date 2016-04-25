@@ -14,6 +14,3 @@ NicoBrowser拡張1.4.4および いんきゅばす1.7.2（作者：雪羽氏）�
 
 ### [[使い方|使い方 1 一般事項]]
 * [最初に必ず読んで.txt](https://github.com/Saccubus/Saccubus1.x/blob/master/document_etc/%E6%9C%80%E5%88%9D%E3%81%AB%E5%BF%85%E3%81%9A%E8%AA%AD%E3%82%93%E3%81%A7.txt)に使い方があります。
-
-### 動画(テスト)
-[1.65.3.3 新機能デモ-onedrive](http://is.gd/Cjctqz) 
