@@ -1,5 +1,3 @@
-(作成中)
-
 ### □動作環境
     Windows XP/7/8/8.1/10 desktop　（多分Vistaも動くはず）
 
