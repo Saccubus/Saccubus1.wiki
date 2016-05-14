@@ -14,3 +14,8 @@
 
 チャネル動画 thread_id getthuminfo可? getflv可  
 　　　　　　　　　 動画：getflvから、 コメント：getflvからthread_id  
+
+gitthuminfo 未ログイン状態でアクセス可能  
+ ext.nicovideo.jp/api/getthumbinfo/
+
+getflv ログイン後にアクセス可能
