@@ -12,7 +12,7 @@
 チャネル動画 so番号 getthuminfo可 getflv不可  
 　　　　　　　　 301 でLocationから thread_idへリダイレクト
 
-チャネル動画 thread_id getthuminfo可? getflv可  
+チャネル動画 thread_id getthuminfo可 getflv可  
 　　　　　　　　　 動画：getflvから、 コメント：getflvからthread_id  
 
 gitthuminfo 未ログイン状態でアクセス可能  
