@@ -2,7 +2,6 @@
 
 ユーザー動画 sm番号 getthuminfo可 getflv可  
 　　　　　　　　　 動画：getflvから、 コメント：getflvからthread_id  
-　　　　　　　　 コメント:thread_idから 
 
 コミュニティ動画 thread_id getthuminfo不可 getflv可  
 　　　　　　　　　 動画：getflvから、 コメント：getflvからthread_id  
