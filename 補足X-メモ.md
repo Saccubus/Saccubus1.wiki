@@ -11,7 +11,7 @@
 マイメモリ　コミュニティ動画と同じ
 
 チャネル動画 so番号 getthuminfo可 getflv不可  
-　　　　　　　　 302 でLocationから thread_idへリダイレクト
+　　　　　　　　 301 でLocationから thread_idへリダイレクト
 
 チャネル動画 thread_id getthuminfo可? getflv可  
 　　　　　　　　　 動画：getflvから、 コメント：getflvからthread_id  
