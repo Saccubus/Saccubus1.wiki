@@ -14,7 +14,8 @@
  [いんきゅばす 旧名：さきゅばすnicobrowser拡張] (https://osdn.jp/projects/coroid/wiki/Inqubus) からソース拝借)
 
 * ニコニコランキングメーカー配布サイト(nicorank)  
- http://www.daily-vocaran.info/nicorank/
+ http://www.daily-vocaran.info/nicorank/  
+ ブラウザセッション共有部分のソースを借用 C#から移植
 
 *  MobileHackerz Knowledgebase Wiki (携帯動画変換君wiki)  
  http://mobilehackerz.jp/archive/wiki/
