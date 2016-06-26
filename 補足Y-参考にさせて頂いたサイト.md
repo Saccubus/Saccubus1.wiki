@@ -9,3 +9,8 @@
 
 * ニコニコランキングメーカー配布サイト(nicorank)  
 　http://www.daily-vocaran.info/nicorank/
+
+* お気に入りの動画を携帯で見よう(あべちんさん)  
+  http://blog.k-tai-douga.com/  
+  特に 「FFmpegビルド」 最新は[2014/02/17](http://blog.k-tai-douga.com/article/87476810.html)
+
