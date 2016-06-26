@@ -28,3 +28,9 @@
 * (旧)ニコニコ動画研究所  
   http://looooooooop.blog35.fc2.com/ 
 　現在のブログ http://nico-lab.net/
+
+* ニコニコ大百科(仮) - 単語記事:つんでれんこ  
+ http://dic.nicovideo.jp/id/4038249  
+
+* つんでれんこ まとめ wiki 夏蓮根  
+http://www43.atwiki.jp/tdenc/pages/21.html
