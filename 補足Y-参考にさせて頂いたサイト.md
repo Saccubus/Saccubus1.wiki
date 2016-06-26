@@ -1,5 +1,5 @@
 ### 参考にさせて頂いたサイト  
-順不同 (ほぼ大体多分　自分の参照時系列順かも？)
+順不同 (ほぼ大体多分　自分の参照時系列順？)
 
 * MineAPの（開発）日記(NNDD)  
  http://d.hatena.ne.jp/MineAP/  
@@ -10,7 +10,7 @@
  http://dic.nicovideo.jp/id/430
 
 * ニコニコサービス仕様(coroid project)  
-　https://osdn.jp/projects/coroid/wiki/NicoApiSpec
+ https://osdn.jp/projects/coroid/wiki/NicoApiSpec
 
 * ニコニコランキングメーカー配布サイト(nicorank)  
 　http://www.daily-vocaran.info/nicorank/
