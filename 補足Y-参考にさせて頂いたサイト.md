@@ -1,4 +1,6 @@
-### 参考にさせて頂いたサイト
+### 参考にさせて頂いたサイト  
+(ほぼ大体多分　自分の参照時系列順)
+
 * MineAPの（開発）日記(NNDD)  
  http://d.hatena.ne.jp/MineAP/  
 (現在のプロジェクトページは
@@ -10,7 +12,7 @@
 * ニコニコランキングメーカー配布サイト(nicorank)  
 　http://www.daily-vocaran.info/nicorank/
 
-*  MobileHackerz Knowledgebase Wiki  
+*  MobileHackerz Knowledgebase Wiki (携帯動画変換君wiki)  
  http://mobilehackerz.jp/archive/wiki/
 
 * お気に入りの動画を携帯で見よう(あべちんさん)  
