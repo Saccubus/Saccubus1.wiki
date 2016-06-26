@@ -10,7 +10,7 @@
  http://dic.nicovideo.jp/id/430
 
 * ニコニコサービス仕様(coroid project)  
- https://osdn.jp/projects/coroid/wiki/NicoApiSpec
+ https://osdn.jp/projects/coroid/wiki/NicoApiSpec  
  [いんきゅばす 旧名：さきゅばすnicobrowser拡張] (https://osdn.jp/projects/coroid/wiki/Inqubus) からソース拝借)
 
 * ニコニコランキングメーカー配布サイト(nicorank)  
