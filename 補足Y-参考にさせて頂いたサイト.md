@@ -27,3 +27,4 @@
 
 * (旧)ニコニコ動画研究所  
   http://looooooooop.blog35.fc2.com/ 
+　現在のブログ http://nico-lab.net/
