@@ -62,6 +62,8 @@ http://www43.atwiki.jp/tdenc/pages/21.html
  現C/C++開発環境
 
 ### 言語学習　参照
+ さきゅばすと直接の関係はないけど
+
 * Javaの学習ならJavaDrive  
  http://www.javadrive.jp/  
  (Javaの学習で)
