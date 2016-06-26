@@ -1,5 +1,5 @@
 ### 参考にさせて頂いたサイト  
-(ほぼ大体多分　自分の参照時系列順)
+順不同 (ほぼ大体多分　自分の参照時系列順かも？)
 
 * MineAPの（開発）日記(NNDD)  
  http://d.hatena.ne.jp/MineAP/  
@@ -24,3 +24,6 @@
 
 * commentart @ウィキ  
  http://www37.atwiki.jp/commentart/
+
+* (旧)ニコニコ動画研究所  
+  http://looooooooop.blog35.fc2.com/ 
