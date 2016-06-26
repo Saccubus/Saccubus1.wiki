@@ -57,7 +57,7 @@ http://www43.atwiki.jp/tdenc/pages/21.html
  https://sourceforge.net/projects/mingw/  
  旧C/C++開発環境
 
-* MSYS2 MinGW-W64  
+* MSYS2 MinGW-w64  
  http://msys2.github.io/  
  現C/C++開発環境
 
