@@ -45,7 +45,7 @@
 http://www43.atwiki.jp/tdenc/pages/21.html
 
 * [2ch掲示板-２ちゃんねる](http://www.2ch.net/)  
- Youtube板などの多くのスレッド
+ Youtube板などの多くのスレッド（順番から言えば最初です）
 
 ### 開発環境
 
