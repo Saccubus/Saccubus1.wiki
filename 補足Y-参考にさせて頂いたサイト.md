@@ -7,10 +7,12 @@
  https://osdn.jp/projects/nndd/)
 
 * Javaの学習ならJavaDrive  
- http://www.javadrive.jp/  (Javaの学習で)
+ http://www.javadrive.jp/  
+ (Javaの学習で)
 
 * Javaメモ目次(Hishidama's Java Memo) - Java  
-http://www.ne.jp/asahi/hishidama/home/tech/java/  (Javaで不明な点を参考に)
+ http://www.ne.jp/asahi/hishidama/home/tech/java/  
+ (Javaで不明な点を参考に)
 
 * ニコニコ大百科(仮) - 単語記事:ニコニコ動画API  
  http://dic.nicovideo.jp/id/430
