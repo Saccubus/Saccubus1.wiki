@@ -16,7 +16,7 @@
 
 * Pleiades - Eclipse プラグイン日本語化プラグイン   
   http://mergedoc.osdn.jp/  
- (Eclipse開発環境)
+ (Java開発環境 Eclipse)
 
 * ニコニコ大百科(仮) - 単語記事:ニコニコ動画API  
  http://dic.nicovideo.jp/id/430
