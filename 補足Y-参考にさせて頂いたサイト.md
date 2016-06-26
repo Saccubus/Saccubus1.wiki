@@ -26,7 +26,7 @@
  http://www37.atwiki.jp/commentart/
 
 * (旧)ニコニコ動画研究所  
-  http://looooooooop.blog35.fc2.com/ 
+  http://looooooooop.blog35.fc2.com/  
 　現在のブログ http://nico-lab.net/
 
 * ニコニコ大百科(仮) - 単語記事:つんでれんこ  
