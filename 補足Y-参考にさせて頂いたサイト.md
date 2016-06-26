@@ -37,6 +37,9 @@
   http://blog.k-tai-douga.com/  
   特に 「FFmpegビルド」 最新は[2014/02/17](http://blog.k-tai-douga.com/article/87476810.html)など
 
+* MinGW MSYS  
+ https://sourceforge.net/projects/mingw/
+
 * ニコニコ動画まとめwiki-コメント技    
  http://nicowiki.com/elsecom.html
 
