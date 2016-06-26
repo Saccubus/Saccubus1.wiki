@@ -41,6 +41,10 @@
  https://sourceforge.net/projects/mingw/  
  旧C/C++開発環境
 
+* MSYS2 MinGW-W64  
+ http://msys2.github.io/  
+ 現C/C++開発環境
+
 * ニコニコ動画まとめwiki-コメント技    
  http://nicowiki.com/elsecom.html
 
