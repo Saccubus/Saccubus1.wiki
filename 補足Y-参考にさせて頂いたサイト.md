@@ -44,6 +44,8 @@
 * つんでれんこ まとめ wiki 夏蓮根  
 http://www43.atwiki.jp/tdenc/pages/21.html
 
+* 2ch Youtube板、ソフトウェア板などの多くのスレッド
+
 ### 開発環境
 
 * Pleiades - Eclipse プラグイン日本語化プラグイン   
