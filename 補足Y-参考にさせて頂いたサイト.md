@@ -48,6 +48,10 @@ http://www43.atwiki.jp/tdenc/pages/21.html
  http://www.javadrive.jp/  
  (Javaの学習で)
 
+* Java言語入門  
+ http://wisdom.sakura.ne.jp/programming/java/index.html  
+ (Javaの学習で)
+
 * Javaメモ目次(Hishidama's Java Memo) - Java  
  http://www.ne.jp/asahi/hishidama/home/tech/java/  
  (Javaで不明な点を参考に)
