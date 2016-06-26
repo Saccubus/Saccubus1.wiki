@@ -19,3 +19,4 @@ gitthumbinfo 未ログイン状態でアクセス可能
  ext.nicovideo.jp/api/getthumbinfo/
 
 getflv ログイン後にアクセス可能
+
