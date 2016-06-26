@@ -2,22 +2,12 @@
 順不同 (ほぼ大体多分　自分の参照時系列順？)  
  ニコニコ関連を書いていくとどんどん増えてしまいました。開発環境関係も追加
 
+#### ニコニコ関連
+
 * MineAPの（開発）日記(NNDD)  
  http://d.hatena.ne.jp/MineAP/  
 (現在のプロジェクトページは
  https://osdn.jp/projects/nndd/)
-
-* Javaの学習ならJavaDrive  
- http://www.javadrive.jp/  
- (Javaの学習で)
-
-* Javaメモ目次(Hishidama's Java Memo) - Java  
- http://www.ne.jp/asahi/hishidama/home/tech/java/  
- (Javaで不明な点を参考に)
-
-* Pleiades - Eclipse プラグイン日本語化プラグイン   
-  http://mergedoc.osdn.jp/  
- (Java開発環境 Eclipse)
 
 * ニコニコ大百科(仮) - 単語記事:ニコニコ動画API  
  http://dic.nicovideo.jp/id/430
@@ -37,14 +27,6 @@
   http://blog.k-tai-douga.com/  
   特に 「FFmpegビルド」 最新は[2014/02/17](http://blog.k-tai-douga.com/article/87476810.html)など
 
-* MinGW MSYS  
- https://sourceforge.net/projects/mingw/  
- 旧C/C++開発環境
-
-* MSYS2 MinGW-W64  
- http://msys2.github.io/  
- 現C/C++開発環境
-
 * ニコニコ動画まとめwiki-コメント技    
  http://nicowiki.com/elsecom.html
 
@@ -60,3 +42,26 @@
 
 * つんでれんこ まとめ wiki 夏蓮根  
 http://www43.atwiki.jp/tdenc/pages/21.html
+
+#### 開発環境
+
+* Javaの学習ならJavaDrive  
+ http://www.javadrive.jp/  
+ (Javaの学習で)
+
+* Javaメモ目次(Hishidama's Java Memo) - Java  
+ http://www.ne.jp/asahi/hishidama/home/tech/java/  
+ (Javaで不明な点を参考に)
+
+* Pleiades - Eclipse プラグイン日本語化プラグイン   
+  http://mergedoc.osdn.jp/  
+ (Java開発環境 Eclipse)
+
+* MinGW MSYS  
+ https://sourceforge.net/projects/mingw/  
+ 旧C/C++開発環境
+
+* MSYS2 MinGW-W64  
+ http://msys2.github.io/  
+ 現C/C++開発環境
+
