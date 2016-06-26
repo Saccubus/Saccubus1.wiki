@@ -6,6 +6,9 @@
 (現在のプロジェクトページは
  https://osdn.jp/projects/nndd/)
 
+* Javaメモ目次(Hishidama's Java Memo) - Java  
+http://www.ne.jp/asahi/hishidama/home/tech/java/
+
 * ニコニコ大百科(仮) - 単語記事:ニコニコ動画API  
  http://dic.nicovideo.jp/id/430
 
