@@ -8,7 +8,7 @@
  http://d.hatena.ne.jp/MineAP/  
 (現在のプロジェクトページは
  https://osdn.jp/projects/nndd/)  
- [getflvの戻り値についてまとめ(2010年8月版)](http://d.hatena.ne.jp/MineAP/20100819/1282201560)
+ getflvの戻り値についてまとめ(2010年8月版)[-](http://d.hatena.ne.jp/MineAP/20100819/1282201560)
 
 * ニコニコ大百科(仮) - 単語記事:ニコニコ動画API  
  http://dic.nicovideo.jp/id/430
