@@ -15,7 +15,7 @@
 
 * ニコニコランキングメーカー配布サイト(nicorank)  
  http://www.daily-vocaran.info/nicorank/  
- ブラウザセッション共有部分のソースを借用 C#から移植
+ SWF解析部分とブラウザセッション共有部分のソースを借用 C#から移植
 
 *  MobileHackerz Knowledgebase Wiki (携帯動画変換君wiki)  
  http://mobilehackerz.jp/archive/wiki/
