@@ -17,7 +17,7 @@ http://www.ne.jp/asahi/hishidama/home/tech/java/  (Javaで不明な点を参考�
 
 * ニコニコサービス仕様(coroid project)  
  https://osdn.jp/projects/coroid/wiki/NicoApiSpec  
- [いんきゅばす(旧名:さきゅばすのNicoBrowser拡張)] (https://osdn.jp/projects/coroid/wiki/Inqubus) からソース拝借)
+ [いんきゅばす(旧名:さきゅばすのNicoBrowser拡張)] (https://osdn.jp/projects/coroid/wiki/Inqubus) からソース借用
 
 * ニコニコランキングメーカー配布サイト(nicorank)  
  http://www.daily-vocaran.info/nicorank/  
