@@ -44,18 +44,6 @@ http://www43.atwiki.jp/tdenc/pages/21.html
 
 ### 開発環境
 
-* Javaの学習ならJavaDrive  
- http://www.javadrive.jp/  
- (Javaの学習で)
-
-* Java言語入門  
- http://wisdom.sakura.ne.jp/programming/java/index.html  
- (Javaの学習で)
-
-* Javaメモ目次(Hishidama's Java Memo) - Java  
- http://www.ne.jp/asahi/hishidama/home/tech/java/  
- (Javaで不明な点を参考に)
-
 * Pleiades - Eclipse プラグイン日本語化プラグイン   
   http://mergedoc.osdn.jp/  
  (Java開発環境 Eclipse)
@@ -68,3 +56,15 @@ http://www43.atwiki.jp/tdenc/pages/21.html
  http://msys2.github.io/  
  現C/C++開発環境
 
+### 言語学習　参照
+* Javaの学習ならJavaDrive  
+ http://www.javadrive.jp/  
+ (Javaの学習で)
+
+* Java言語入門  
+ http://wisdom.sakura.ne.jp/programming/java/index.html  
+ (Javaの学習で)
+
+* Javaメモ目次(Hishidama's Java Memo) - Java  
+ http://www.ne.jp/asahi/hishidama/home/tech/java/  
+ (Javaで不明な点を参考に)
