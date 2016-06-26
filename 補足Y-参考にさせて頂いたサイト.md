@@ -13,7 +13,7 @@
  https://osdn.jp/projects/coroid/wiki/NicoApiSpec
 
 * ニコニコランキングメーカー配布サイト(nicorank)  
-　http://www.daily-vocaran.info/nicorank/
+ http://www.daily-vocaran.info/nicorank/
 
 *  MobileHackerz Knowledgebase Wiki (携帯動画変換君wiki)  
  http://mobilehackerz.jp/archive/wiki/
