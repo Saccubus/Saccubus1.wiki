@@ -6,6 +6,9 @@
 (現在のプロジェクトページは
  https://osdn.jp/projects/nndd/)
 
+* ニコニコ大百科(仮) - 単語記事:ニコニコ動画API  
+ http://dic.nicovideo.jp/id/430
+
 * ニコニコサービス仕様(coroid project)  
 　https://osdn.jp/projects/coroid/wiki/NicoApiSpec
 
