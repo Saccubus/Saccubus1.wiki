@@ -14,6 +14,10 @@
  http://www.ne.jp/asahi/hishidama/home/tech/java/  
  (Javaで不明な点を参考に)
 
+* Pleiades - Eclipse プラグイン日本語化プラグイン   
+  http://mergedoc.osdn.jp/  
+ (Eclipse開発環境)
+
 * ニコニコ大百科(仮) - 単語記事:ニコニコ動画API  
  http://dic.nicovideo.jp/id/430
 
