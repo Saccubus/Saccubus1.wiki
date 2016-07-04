@@ -1,0 +1,27 @@
+### 現状のさきゅばす1.xx用ffmpegのHW支援はこんな感じです(2016/07/04)
+HW支援なので使えるHWの条件がそれぞれあります（未詳）
+
+- DXVA2　Windows DirectXのHWアクセラレーション  
+　メインオプションに -hwaccel dxva2
+
+- NVENC　NVIDIA のグラフィックスのHW支援  
+　出力オプションの -vcodec部分を変更　-vcodec h264_nvenc
+
+- intel-qsv 　Intel CPUチップセットまたはCPUチップ内蔵GPU(HD グラフィックス等）のHW支援  
+　出力オプションの -vcodec部分を変更　-c:v h264_qsv -look_ahead 0
+
+### sm9を512x385コメント付きエンコード比較  
+Windows10 64bit core-i7 6700k (skylake)  
+HW用の専用オプションは未使用  
+変換時間(オプションが適当なので動作確認以上の意味はありません)  
+デフォルト 　2分04秒246ミリ  
+DXVA2　1分55秒901ミリ  
+nvenc　1分41秒232ミリ  
+intel-qsv　1分51秒596ミリ
+
+### 参考サイト
+- Jenkinsビルドさきゅばす1.xx用ffmpeg [ffmpeg_1.x_20160704_050323](http://ci.ledyba.org/job/SaccubusFFmpegBuild_1.x/542/)
+
+- [ffmpegのHW支援wiki(英語)](https://trac.ffmpeg.org/wiki/HWAccelIntro)
+
+- [QSVEncC 導入・使用方法について(AviUtlプラグイン) rigayaの日記兼メモ帳](http://rigaya34589.blog135.fc2.com/blog-entry-704.html)
