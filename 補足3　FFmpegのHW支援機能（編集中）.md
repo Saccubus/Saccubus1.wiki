@@ -19,7 +19,7 @@ DXVA2　1分55秒901ミリ
 nvenc　1分41秒232ミリ  
 intel-qsv　1分51秒596ミリ
 
-### 参考サイト
+### 参照サイト
 - Jenkinsビルドさきゅばす1.xx用ffmpeg [ffmpeg_1.x_20160704_050323](http://ci.ledyba.org/job/SaccubusFFmpegBuild_1.x/542/)
 
 - [ffmpegのHW支援wiki(英語)](https://trac.ffmpeg.org/wiki/HWAccelIntro)
