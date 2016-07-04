@@ -1,4 +1,4 @@
-### 現状のさきゅばす1.xx用ffmpegのHW支援はこんな感じです(2016/07/04)
+### 現状のさきゅばす1.xx用ffmpegのHW支援はこんな感じです(Jenkinsビルドffmpeg 2016/07/04)
 HW支援なので使えるHWの条件がそれぞれあります（未詳）
 
 - DXVA2　Windows DirectXのHWアクセラレーション  
