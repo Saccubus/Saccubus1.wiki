@@ -8,7 +8,7 @@ CPU側の演算器などは自動的に使用されるはず(ffmpegの--enable-r
 - NVENC(*2)　NVIDIA のグラフィックスのHW支援  
 　出力オプションの -vcodec部分を変更　-vcodec h264_nvenc
 
-- Intel QSV 　Intel CPUチップセットまたはCPUチップ内蔵GPU(HD グラフィックス等）のHW支援  
+- Intel QSV(*3) 　Intel CPUチップセットまたはCPUチップ内蔵GPU(HD グラフィックス等）のHW支援  
 　出力オプションの -vcodec部分を変更　-c:v h264_qsv -look_ahead 0
 
  *1 _DXVA2： -threads 0 では "Hardware accelerated decoding with frame threading is known to be unstable and its use is discouraged."という警告が出るので使わないほうがいいか？_  
@@ -16,7 +16,7 @@ CPU側の演算器などは自動的に使用されるはず(ffmpegの--enable-r
 
  *2 _NVENC： こちらの環境では(下の動作確認では大丈夫だったが)オプションによっては画像崩壊(1とは別現象)する。適切なオプションがまだわからない_
 
- ** _こちらの環境ではNVIDIAグラフィックス(非Optimus)と内蔵GPUを両方オンにしておくとvcodecを変更するだけで切り替えられるようだ_
+ *3 _こちらの環境ではNVIDIAグラフィックス(非Optimus)と内蔵GPUを両方オンにしてvcodecを変更するだけで切り替えられた_
 
 ### sm9を512x384コメント付きエンコード比較  
 Windows10 64bit core-i7 6700k (skylake)  
