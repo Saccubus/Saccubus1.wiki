@@ -7,7 +7,8 @@ HW支援なので使えるHWの条件がそれぞれあります（未詳）
 　_こちらの環境でも画像にノイズが出る場合がある（hwaccelのせいかどうかは不確実）_
 
 - NVENC　NVIDIA のグラフィックスのHW支援  
-　出力オプションの -vcodec部分を変更　-vcodec h264_nvenc
+　出力オプションの -vcodec部分を変更　-vcodec h264_nvenc  
+　_注：こちらではオプションによっては画像崩壊する。適切なオプションがまだわからない_
 
 - Intel QSV 　Intel CPUチップセットまたはCPUチップ内蔵GPU(HD グラフィックス等）のHW支援  
 　出力オプションの -vcodec部分を変更　-c:v h264_qsv -look_ahead 0
