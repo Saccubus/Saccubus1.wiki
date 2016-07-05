@@ -11,7 +11,7 @@ CPU側の演算器などは自動的に使用されるはず(ffmpegの--enable-r
 - Intel QSV(*3) 　Intel CPUチップセットまたはCPUチップ内蔵GPU(HD グラフィックス等）のHW支援  
 　出力オプションの -vcodec部分を変更　-c:v h264_qsv -look_ahead 0
 
- *1 _ -threads 0 では "Hardware accelerated decoding with frame threading is known to be unstable and its use is discouraged."という警告が出るので使わないほうがいいか？_  
+ *1 _-threads 0 では "Hardware accelerated decoding with frame threading is known to be unstable and its use is discouraged."という警告が出るので使わないほうがいいか？_  
 　_こちらの環境でも画像にノイズが出る場合がある（hwaccelのせいかどうかは不確実）_  
 
  *2 _こちらの環境では(下の動作確認では大丈夫だったが)オプションによっては画像崩壊(1とは別現象)する。適切なオプションがまだわからない_
