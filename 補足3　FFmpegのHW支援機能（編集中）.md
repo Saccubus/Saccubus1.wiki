@@ -2,8 +2,8 @@
 HW支援なので使えるHWの条件がそれぞれあります（未詳）
 
 - DXVA2　Windows DirectXのHWアクセラレーション  
-　メインオプションに -hwaccel dxva2
-追記： -thread 0ありだと"Hardware accelerated decoding with frame threading is known to be unstable and its use is discouraged."という警告が出る
+　メインオプションに -hwaccel dxva2  
+　追記： -threads 0　だと"Hardware accelerated decoding with frame threading is known to be unstable and its use is discouraged."という警告が出るので使わないほうがいい？
 
 - NVENC　NVIDIA のグラフィックスのHW支援  
 　出力オプションの -vcodec部分を変更　-vcodec h264_nvenc
