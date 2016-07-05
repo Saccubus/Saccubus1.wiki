@@ -2,17 +2,20 @@
 HW支援なので使えるHWの条件がそれぞれあります（未詳）  
 CPU側の演算器などは自動的に使用されるはず(ffmpegの--enable-runtime-cpudetectで)
 
-- DXVA2　Windows DirectXのHWアクセラレーション  
-　メインオプションに -hwaccel dxva2  
-　_注意： -threads 0 では "Hardware accelerated decoding with frame threading is known to be unstable and its use is discouraged."という警告が出るので使わないほうがいいか？_  
-　_こちらの環境でも画像にノイズが出る（*1）場合がある（hwaccelのせいかどうかは不確実）_
+- DXVA2(*1)　Windows DirectXのHWアクセラレーション  
+　メインオプションに -hwaccel dxva2
 
-- NVENC　NVIDIA のグラフィックスのHW支援  
-　出力オプションの -vcodec部分を変更　-vcodec h264_nvenc  
-　_注：こちらではオプションによっては画像崩壊(*2)する。適切なオプションがまだわからない_
+- NVENC(*2)　NVIDIA のグラフィックスのHW支援  
+　出力オプションの -vcodec部分を変更　-vcodec h264_nvenc
 
 - Intel QSV 　Intel CPUチップセットまたはCPUチップ内蔵GPU(HD グラフィックス等）のHW支援  
 　出力オプションの -vcodec部分を変更　-c:v h264_qsv -look_ahead 0
+
+ *1 _DXVA2： -threads 0 では "Hardware accelerated decoding with frame threading is known to be unstable and its use is discouraged."という警告が出るので使わないほうがいいか？_  
+　_こちらの環境でも画像にノイズが出る場合がある（hwaccelのせいかどうかは不確実）_  
+
+ *2 _NVENC： こちらの環境では(下の動作確認では大丈夫だったが)オプションによっては画像崩壊する。適切なオプションがまだわからない_
+
 
 ### sm9を512x384コメント付きエンコード比較  
 Windows10 64bit core-i7 6700k (skylake)  
