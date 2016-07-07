@@ -18,7 +18,7 @@ CPU側の演算器などは自動的に使用されるはず(ffmpegの--enable-r
 
  *2 _オプション -pix_fmt yuv420p を指定すると画面下半分の色が変になる。 nv12なら問題なさそう_
 
- *3 _内蔵GPUを使うにはマザーボードのBIOSでiGPU MultiMoniterを有効にする必要がある_  
+ *3 _内蔵GPUを使うにはマザーボードのBIOSで`iGPU MultiMoniter`を有効にする必要がある_  
   _こちらの環境ではNVIDIAと内蔵GPUを両方オンにしてvcodecを変更するだけで使用できた_
   
 
