@@ -1,7 +1,6 @@
 ### 現状のさきゅばす1.xx用ffmpegの(GPU)HW支援はこんな感じです(Jenkinsビルドffmpeg 2016/07/04)
 HW支援なので使えるHWの条件がそれぞれあります（未詳）  
-CPU側の演算器などは自動的に使用されるはず(ffmpegの--enable-runtime-cpudetectで)  
-NVENC, QSVは threading無しだが -threads を指定してもffmpeg複数起動しても不具合はないようだ
+CPU側の演算器などは自動的に使用されるはず(ffmpegの--enable-runtime-cpudetectで)
 
 - DXVA2(*1)　Windows DirectXのHWアクセラレーション  
 　メインオプションに -hwaccel dxva2 (使用非推奨)
@@ -18,6 +17,8 @@ NVENC, QSVは threading無しだが -threads を指定してもffmpeg複数起�
  *1 _-threads 0 では  
 `"Hardware accelerated decoding with frame threading is known to be unstable and its use is discouraged."`  
 という警告が出るので使わないほうが良い。（-threads 1でもffmpegを複数同時に実行するとダメ）_  
+_NVENC, QSVは threading機能無しだが -threads を指定してもffmpeg複数起動しても不具合はないようだ_
+  
 
  *2 _オプション -pix_fmt yuv420p を指定すると画面下半分の色が変になる。 nv12なら問題なさそう_
 
