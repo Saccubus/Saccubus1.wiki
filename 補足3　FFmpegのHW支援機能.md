@@ -38,9 +38,9 @@ _NVENC, QSVは threading機能無しだが -threads を指定してもffmpeg複�
 Windows10 64bit core-i7 6700k (skylake) NVIDIA GTX TITANX  
 配布オプション　PC_640x384アス比共通による 
 変換時間	
-　libx264　　　1分55秒  
-　NVENC　　　1分40秒  
-　QSV　　　　1分36秒  
+　libx264　　　1分55秒　　66MB  
+　NVENC　　　1分40秒　　60MB  
+　QSV　　　　1分36秒　　62MB  
 
 ### ユーザー生放送タイムシフト(30分)を640x360(入力音声サイズ)でコメント付きエンコード比較
 　　　　　変換時間　変換後サイズ　変換中使用率  
