@@ -45,8 +45,8 @@ Windows10 64bit core-i7 6700k (skylake) NVIDIA GTX TITANX
 ### ユーザー生放送タイムシフト(30分)を640x360(入力音声サイズ)でコメント付きエンコード比較
 　　　　　変換時間　変換後サイズ　変換中使用率  
 libx264　　3分36秒　82MB　　CPU70%  
-NVENC　　3分48秒　314MB(*4)　CPU20%-GTX50%  
-QSV　　　3分45秒　293MB(*4)　CPU20%-GTX0%  
+NVENC　　3分48秒　314MB(＊4)　CPU20%-GTX50%  
+QSV　　　3分45秒　293MB(＊4)　CPU20%-GTX0%  
 *4 -crfオプションがうまく効いてない可能性
 
 
