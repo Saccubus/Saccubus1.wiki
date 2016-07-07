@@ -49,7 +49,7 @@ QSV　　　3分45秒　293MB(*4)　CPU20%-GTX0%
 *4 -crfオプションがうまく効いてない可能性
 
 
-### 参照サイト
+### 参考サイト
 - Jenkinsビルドさきゅばす1.xx用ffmpeg [ffmpeg_1.x_20160704_050323](http://ci.ledyba.org/job/SaccubusFFmpegBuild_1.x/542/)
 
 - [ffmpegのHW支援wiki(英語)](https://trac.ffmpeg.org/wiki/HWAccelIntro)
