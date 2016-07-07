@@ -6,10 +6,12 @@ CPU側の演算器などは自動的に使用されるはず(ffmpegの--enable-r
 　メインオプションに -hwaccel dxva2 (使用非推奨)
 
 - NVENC(*2)　NVIDIA のグラフィックスのHW支援  
-　出力オプションの `-vcodec libx264 -pix_fmt yuv420p` を　`-vcodec h264_nvenc -pix_fmt nv12` に変更
+　出力オプションの `-vcodec libx264 -pix_fmt yuv420p` を  
+　`-vcodec h264_nvenc -pix_fmt nv12` に変更
 
 - Intel QSV(*3) 　Intel CPUチップセットまたはCPUチップ内蔵GPU(HD グラフィックス等）のHW支援  
-　出力オプションの `-vcodec libx264 -pix_fmt yuv420p` を　`-vcodec h264_qsv -look_ahead 0` に変更
+　出力オプションの `-vcodec libx264 -pix_fmt yuv420p` を  
+　`-vcodec h264_qsv -look_ahead 0` に変更
 
 
  *1 _-threads 0 では  
