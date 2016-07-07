@@ -1,6 +1,6 @@
 ### 現状のさきゅばす1.xx用ffmpegの(GPU)HW支援はこんな感じです(Jenkinsビルドffmpeg 2016/07/04)
 HW支援なので使えるHWの条件がそれぞれあります（未詳）  
-CPU側の演算器などは自動的に使用されるはず(ffmpegの--enable-runtime-cpudetectで)
+CPU側の演算器などは自動的に使用されるはず(ffmpegの--enable-runtime-cpudetectで)  
 NVENC, QSVは threading無しだが -threads を指定してもffmpeg複数起動しても不具合はないようだ
 
 - DXVA2(*1)　Windows DirectXのHWアクセラレーション  
