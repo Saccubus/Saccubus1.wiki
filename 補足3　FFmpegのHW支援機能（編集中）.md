@@ -28,9 +28,16 @@ CPU側の演算器などは自動的に使用されるはず(ffmpegの--enable-r
 Windows10 64bit core-i7 6700k (skylake) NVIDIA GTX TITANX  
 HW用の専用オプションは未使用  
 変換時間	
-　libx264　　　　　1:55  
-　NVENC　　　　　1:40  
-　INTEL-QSV　　1:36  
+　libx264　　　1分55秒  
+　NVENC　　　1分40秒  
+　QSV　　　　1分36秒  
+
+### ユーザー生放送タイムシフト(30分)を640x360(入力音声サイズ)でコメント付きエンコード比較
+libx264　　3分36秒　82MB　　CPU70%  
+NVENC　　3分48秒　314MB(*4)　CPU20%-GTX50%  
+QSV　　　3分45秒　293MB(*4)　CPU20%-GTX0%  
+*4 -crfオプションがうまく効いてない可能性
+
 
 ### 参照サイト
 - Jenkinsビルドさきゅばす1.xx用ffmpeg [ffmpeg_1.x_20160704_050323](http://ci.ledyba.org/job/SaccubusFFmpegBuild_1.x/542/)
