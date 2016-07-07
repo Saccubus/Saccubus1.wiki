@@ -7,7 +7,10 @@ CPU側の演算器などは自動的に使用されるはず(ffmpegの--enable-r
 
 - NVENC(*2)　NVIDIA のグラフィックスのHW支援  
 　出力オプションの `-vcodec libx264 -pix_fmt yuv420p` を  
-　`-vcodec h264_nvenc -pix_fmt nv12` に変更
+　`-vcodec h264_nvenc -pix_fmt nv12` に変更  
+使用可能なNVIDIA グラフィックボードは
+　https://developer.nvidia.com/nvidia-video-codec-sdk#gpulist
+　を見て下さい。
 
 - Intel QSV(*3) 　Intel CPUチップセットまたはCPUチップ内蔵GPU(HD グラフィックス等）のHW支援  
 　出力オプションの `-vcodec libx264 -pix_fmt yuv420p` を  
