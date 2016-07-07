@@ -1,4 +1,4 @@
-### 現状のさきゅばす1.xx用ffmpegの(GPU)HW支援はこんな感じです(saccubus1.65.7.1 ffmpeg80914d 2016/07/07)
+### 現状のさきゅばす1.xx用ffmpegの(GPU)HW支援はこんな感じです([saccubus1.65.7.1](https://github.com/Saccubus/Saccubus1.x/releases/tag/1.65.7.1) ffmpeg80914d 2016/07/07)
 HW支援なので使えるHWの条件がそれぞれあります  
 
 - DXVA2(*1)　Windows DirectXのHWアクセラレーション  
