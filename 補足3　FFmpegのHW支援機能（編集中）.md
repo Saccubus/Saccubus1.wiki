@@ -12,7 +12,7 @@ CPU側の演算器などは自動的に使用されるはず(ffmpegの--enable-r
 　https://developer.nvidia.com/nvidia-video-codec-sdk#gpulist  
 　を見て下さい。
 
-- Intel QSV(*3) 　Intel CPUチップセットまたはCPUチップ内蔵GPU(HD グラフィックス等）のHW支援  
+- Intel QSV(*3) 　Intel CPU内蔵GPUのHW支援  
 　出力オプションの `-vcodec libx264 -pix_fmt yuv420p` を  
 　`-vcodec h264_qsv -look_ahead 0` に変更  
 　Intel CPUで使用可能なものは以下でCPUのコードを検索して  
