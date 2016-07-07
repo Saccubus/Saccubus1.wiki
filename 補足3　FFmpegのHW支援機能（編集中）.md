@@ -3,33 +3,32 @@ HW支援なので使えるHWの条件がそれぞれあります（未詳）
 CPU側の演算器などは自動的に使用されるはず(ffmpegの--enable-runtime-cpudetectで)
 
 - DXVA2(*1)　Windows DirectXのHWアクセラレーション  
-　メインオプションに -hwaccel dxva2
+　メインオプションに -hwaccel dxva2 (使用非推奨)
 
 - NVENC(*2)　NVIDIA のグラフィックスのHW支援  
-　出力オプションの -vcodec部分を変更　-vcodec h264_nvenc
+　出力オプションの `-vcodec libx264 -pix_fmt yuv420p` を　`-vcodec h264_nvenc -pix_fmt nv12` に変更
 
 - Intel QSV(*3) 　Intel CPUチップセットまたはCPUチップ内蔵GPU(HD グラフィックス等）のHW支援  
-　出力オプションの -vcodec部分を変更　-c:v h264_qsv -look_ahead 0
+　出力オプションの `-vcodec libx264 -pix_fmt yuv420p` を　`-vcodec h264_qsv -look_ahead 0` に変更
 
- *1 _-threads 0 では "Hardware accelerated decoding with frame threading is known to be unstable and its use is discouraged."という警告が出るので使わないほうがいいか？_  
-　_こちらの環境でも画像にノイズが出る場合がある（hwaccelのせいかどうかは不確実）_  
-  wikiのテスト用コマンドは -threads 1 がある  
-   `ffmpeg -hwaccel dxva2 -threads 1 -i INPUT -f null - -benchmark`  
 
- *2 _こちらの環境では(下の動作確認では大丈夫だったが)オプションによっては画像崩壊(1とは別現象)する。適切なオプションがまだわからない_
+ *1 _-threads 0 では  
+`"Hardware accelerated decoding with frame threading is known to be unstable and its use is discouraged."`  
+という警告が出るので使わないほうが良い。（-threads 1でもffmpegを複数同時に実行するとダメ）_  
 
- *3 _内蔵GPUがデバイスマネージャで見えなかったのでマザーボードのBIOSでiGPU MultiMoniterを有効にする必要があった_  
-  _こちらの環境ではNVIDIAグラフィックス(非Optimus)と内蔵GPUを両方オンにしてvcodecを変更するだけで使用できた(切り替えられた)_
+ *2 _オプション -pix_fmt yuv420p を指定すると画面下半分の色が変になる。 nv12なら問題なさそう_
+
+ *3 _内蔵GPUを使うにはマザーボードのBIOSでiGPU MultiMoniterを有効にする必要がある_  
+  _こちらの環境ではNVIDIAと内蔵GPUを両方オンにしてvcodecを変更するだけで使用できた_
   
 
-### sm9を512x384コメント付きエンコード比較  
-Windows10 64bit core-i7 6700k (skylake)  
+### 1380964938(sm9マイメモリー)を512x384コメント付きエンコード比較  
+Windows10 64bit core-i7 6700k (skylake) NVIDIA GTX TITANX  
 HW用の専用オプションは未使用  
-変換時間(オプションが適当なので動作確認以上の意味はありません)  
-デフォルト 　2分04秒246ミリ  
-DXVA2　1分55秒901ミリ  
-NVENC　1分41秒232ミリ  
-Intel QSV　1分51秒596ミリ
+変換時間	
+　libx264　　　　　1:55  
+　NVENC　　　　　1:40  
+　INTEL-QSV　　1:36  
 
 ### 参照サイト
 - Jenkinsビルドさきゅばす1.xx用ffmpeg [ffmpeg_1.x_20160704_050323](http://ci.ledyba.org/job/SaccubusFFmpegBuild_1.x/542/)
