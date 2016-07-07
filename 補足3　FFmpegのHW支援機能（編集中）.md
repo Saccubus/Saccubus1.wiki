@@ -20,6 +20,8 @@ CPU側の演算器などは自動的に使用されるはず(ffmpegの--enable-r
  http://ark.intel.com/ja#@Processors
 
 
+***
+
 
  *1 _-threads 0 では  
 `"Hardware accelerated decoding with frame threading is known to be unstable and its use is discouraged."`  
