@@ -2,7 +2,7 @@
 HW支援なので使えるHWの条件がそれぞれあります  
 
 - DXVA2(*1)　Windows DirectXのHWアクセラレーション  
-　メインオプションに -hwaccel dxva2 (使用非推奨)
+　入力オプションに `-hwaccel dxva2 -threads 1` 追加
 
 - NVENC(*2)　NVIDIA のグラフィックスのHW支援  
 　出力オプションの `-vcodec libx264 -pix_fmt yuv420p` を  
@@ -22,12 +22,8 @@ HW支援なので使えるHWの条件がそれぞれあります
 ***
 
 
- *1 __-threads 1を入力オプションに入れれば出力をフレームスレッディングしても問題ないらしい(検証中)__  
->>-threads 0 では  
-`"Hardware accelerated decoding with frame threading is known to be unstable and its use is discouraged."`  
-という警告が出るので使わないほうが良い。（-threads 1でもffmpegを複数同時に実行するとダメ）
-
-_NVENC, QSVは threading機能無しだが -threads を指定してもffmpeg複数起動しても不具合はないようだ_
+ *1 __-threads 1を入力オプションに入れれば出力をフレームスレッディングしても問題ないようです__  
+_NVENC, QSVはthreading機能無いが `-threads 0`を指定してもffmpeg複数起動しても大丈夫のよう_
   
 
  *2 _オプション -pix_fmt yuv420p を指定すると画面下半分の色が変になる。 nv12なら問題なさそう_
