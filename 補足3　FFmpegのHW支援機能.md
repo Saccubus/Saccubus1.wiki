@@ -22,9 +22,11 @@ HW支援なので使えるHWの条件がそれぞれあります
 ***
 
 
- *1 _-threads 0 では  
+ *1 __-threads 1を入力オプションに入れれば出力をフレームスレッディングしても問題ないらしい(検証中)__  
+>>-threads 0 では  
 `"Hardware accelerated decoding with frame threading is known to be unstable and its use is discouraged."`  
-という警告が出るので使わないほうが良い。（-threads 1でもffmpegを複数同時に実行するとダメ）_  
+という警告が出るので使わないほうが良い。（-threads 1でもffmpegを複数同時に実行するとダメ）
+
 _NVENC, QSVは threading機能無しだが -threads を指定してもffmpeg複数起動しても不具合はないようだ_
   
 
