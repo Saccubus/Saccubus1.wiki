@@ -48,7 +48,7 @@ Windows10 64bit core-i7 6700k (skylake) NVIDIA GTX TITANX
 libx264　　3分36秒　82MB　　CPU70%  
 NVENC　　3分48秒　314MB(＊4)　CPU20%-GTX50%  
 QSV　　　3分45秒　293MB(＊4)　CPU20%-GTX0%-iGPU??%  
-*4 -crfオプションがうまく効いてない可能性
+＊4 -crfオプションがうまく効いてない可能性
 
 
 ### 参考サイト
