@@ -28,7 +28,7 @@ _NVENC, QSVはthreading機能無いが `-threads 0`を指定してもffmpeg複�
 
  *2 _オプション -pix_fmt yuv420p を指定すると画面下半分の色が変になる。 nv12なら問題なさそう_
 
- *3 _内蔵GPUを使うにはマザーボードのBIOSで`iGPU MultiMoniter`を有効にする必要がある_  
+ *3 _グラボ付きPCでデバイスマネージャに表示されない内蔵GPUを使うにはマザーボードのBIOSで`iGPU MultiMoniter`を有効にする必要がある_  
  
   
 
