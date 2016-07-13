@@ -48,8 +48,16 @@ Windows10 64bit core-i7 6700k (skylake) NVIDIA GTX TITANX
 libx264　　3分36秒　82MB　　CPU70%  
 NVENC　　3分48秒　314MB(＊4)　CPU20%-GTX50%  
 QSV　　　3分45秒　293MB(＊4)　CPU20%-GTX0%-iGPU??%  
-＊4 -crfオプションがうまく効いてない可能性
+＊4 -crfオプションがうまく効いてない可能性  
 
+＊追記　効かないcrfの代わりに -b:v ビットレート指定を変更すると簡単に容量が小さくなりました。  
+このflvの場合は変換後の画質は変わらなかった。  
+-presetを変えても変化がないが-q指定をすると画質が大幅に落ちました。  
+ユーザー生放送の放送時最大ビットレートは380kbpsほど？15fps→30fpsに変換しているが  
+NVENC　-b:v　300k　3分58秒　116MB  
+NVENC　-b:v 500k　3分59秒 157MB  
+QSV　-b:v　300k　3分56秒　108MB
+　　
 
 ### 参考サイト
 - Jenkinsビルドさきゅばす1.xx用ffmpeg [ffmpeg_1.x_20160704_050323](http://ci.ledyba.org/job/SaccubusFFmpegBuild_1.x/542/)
