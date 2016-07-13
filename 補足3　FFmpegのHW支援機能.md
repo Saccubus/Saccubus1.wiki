@@ -56,7 +56,8 @@ QSV　　　3分45秒　293MB(＊4)　CPU20%-GTX0%-iGPU??%
 ユーザー生放送の放送時最大ビットレートは380kbpsほど？15fps→30fpsに変換しているが  
 NVENC　-b:v　300k　3分58秒　116MB  
 NVENC　-b:v 500k　3分59秒 157MB  
-QSV　-b:v　300k　3分56秒　108MB
+QSV　-b:v　300k　3分56秒　108MB  
+(参考: libx264は -crf 23 -b:v 1400k で変換後の画像ビットレートは 314kbps)
 　　
 
 ### 参考サイト
