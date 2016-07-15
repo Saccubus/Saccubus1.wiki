@@ -10,8 +10,8 @@ HW支援なので使えるHWの条件がそれぞれあります
 使用可能なNVIDIA グラフィックボードは  
 　https://developer.nvidia.com/nvidia-video-codec-sdk#gpulist  
 　を見て下さい。  
-　グラフィックボードの種類により並列エンコード数に制限がありそれ以上の実行を行うとffmpegがエラー終了します。  
-　さきゅばすの場合は同時変換数を制限値以下にして下さい。
+　**グラフィックボードの種類により並列エンコード数に制限がありそれ以上の実行を行うとffmpegがエラー終了します。　Desktop&Mobile-GeForce (Kepler & Maxwell)は 2まで  **
+　**さきゅばすの同時変換数を制限値”2”以下にして下さい。**
 
 - Intel QSV(*3) 　Intel CPU内蔵GPUのHW支援  
 　出力オプションの `-vcodec libx264 -pix_fmt yuv420p` を  
