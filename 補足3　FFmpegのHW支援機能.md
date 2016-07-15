@@ -11,7 +11,7 @@ HW支援なので使えるHWの条件がそれぞれあります
 　https://developer.nvidia.com/nvidia-video-codec-sdk#gpulist  
 　を見て下さい。
 
-  **グラフィックボードの種類により並列エンコード数に制限があり それ以上の実行を行うと**  
+　**グラフィックボードの種類により並列エンコード数に制限があり それ以上の実行を行うと**  
 　**ffmpegがエラー終了します。　Desktop&Mobile-GeForce (Kepler & Maxwell)は2まで**    
 　**さきゅばすの同時変換数を制限値”2”以下にして下さい。**
 
