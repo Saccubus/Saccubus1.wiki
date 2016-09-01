@@ -4,8 +4,7 @@
  動画：getflvから、 コメント：getflvからthread_id  
 
   *  コミュニティ動画 thread_id getthumbinfo不可 getflv可  
-　動画：getflvから、 コメント：getflvからthread_id  
-　　　　　　　　 thumbinfoはsm番号を逆引き
+　動画：getflvから、 コメント：getflvからthread_id  　thumbinfoはsm番号を逆引き
 
   *  マイメモリ　コミュニティ動画と同じ
 
