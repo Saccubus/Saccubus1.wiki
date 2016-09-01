@@ -1,4 +1,4 @@
-動画ID　と　thread_id
+### 1. 動画ID　と　thread_id
 
 ユーザー動画 sm番号 getthumbinfo可 getflv可  
 　　　　　　　　　 動画：getflvから、 コメント：getflvからthread_id  
@@ -18,5 +18,18 @@
 gitthumbinfo 未ログイン状態でアクセス可能  
  ext.nicovideo.jp/api/getthumbinfo/
 
-getflv ログイン後にアクセス可能
+getflv ログイン後にアクセス可能  
 
+
+###  2. 新エンコード(dmcサーバ)について
+
+  *  ニコニコインフォ(8/26追記)　　http://blog.nicovideo.jp/niconews/ni062609.html
+
+  *  ニコニコ動画まとめwiki ＃エンコード設定(8/23)　　 　 http://nicowiki.com/encode.html#d6da8a29
+
+  *  rigayaの日記兼メモ帳 ニコ動の新しい動画エンコード方式について (終) (8/30) http://rigaya34589.blog135.fc2.com/blog-entry-828.html
+
+  *  2ch ニコニコ動画本スレッド Part731>>327(8/20)　http://potato.2ch.net/test/read.cgi/streaming/1471492784/327  
+      (参考　旧鯖の100MB越えPart732>>100(8/26)　http://potato.2ch.net/test/read.cgi/streaming/1472054120/100)
+
+  *  ZenzaWatch (両方のサーバを選択視聴可能)HTML5版ニコニコ動画プレイヤーGreasemonkeyスクリプト　https://greasyfork.org/ja/scripts/14391-zenzawatch (最新8/28 随時更新)
