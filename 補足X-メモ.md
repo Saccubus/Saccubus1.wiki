@@ -1,4 +1,4 @@
-### 1. 動画ID　と　thread_id
+###  動画ID　と　thread_id
 
   *  ユーザー動画 sm番号 getthumbinfo可 getflv可  
  動画：getflvから、 コメント：getflvからthread_id  
@@ -20,7 +20,7 @@
   *  getflv ログイン後にアクセス可能  
 
 
-###  2. 新エンコード(dmcサーバ)について
+###  新エンコード(dmcサーバ)について
 
   *  ニコニコインフォ(8/26追記)  
 　http://blog.nicovideo.jp/niconews/ni062609.html
