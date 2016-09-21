@@ -39,7 +39,7 @@
   *  ZenzaWatch (両方のサーバを選択視聴可能)HTML5版ニコニコ動画プレイヤーGreasemonkeyスクリプト  
 　https://greasyfork.org/ja/scripts/14391-zenzawatch (最新8/28 随時更新)
 
-  *  nicoddd(プレミアム会員専用のニコニコ動画専用ブラウザ) も dmc対応（8/30 以後随時更新）　　
+  *  nicoddd(プレミアム会員専用のニコニコ動画専用ブラウザ) も dmc対応（8/30 以後随時更新）  
 http://air.fem.jp/nicoddd/
 
   *  ニコ動に5分の動画を1.5GBで投稿すると80MB以下に再圧縮される（9/10まとめ)  
