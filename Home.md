@@ -16,3 +16,16 @@ https://github.com/orz-/build-ffmpeg-mingw
 
 ### [[使い方|使い方 1 一般事項]]
 * [最初に必ず読んで.txt](https://github.com/Saccubus/Saccubus1.x/blob/master/document_etc/%E6%9C%80%E5%88%9D%E3%81%AB%E5%BF%85%E3%81%9A%E8%AA%AD%E3%82%93%E3%81%A7.txt)に使い方があります。
+
+### 最近の更新
+1.66.1.2 　ffmpeg n3.2に更新　NVENC API 7.x対応(Pascal GTX 1060,1070,1080以降)  
+1.66.1.1a　auto.bat時のログ出力, http://・・・smid?ref= 形式時のバグ修正  
+1.66.1.1a　キーワード・タグ検索でタイトルの抽出修正  
+1.66.1.0 　dmc(S)ダウンロード修正,既定で有効  
+1.66.0.9 　dmcサーバ動画ダウンロード少し高速化(再)  
+1.65.8.5 　dmcサーバ動画対応  
+1.65.7.8 　ログインチェックボタン追加  
+1.65.7.8 　メニュー項目にLatestRelease更新追加  
+1.65.7.8 　SaveThumbinfoMetadata=trueの時thumbInfoデータをメタデータ<description>として埋め込む(暫定)  
+1.65.7.1 　実行中にログview表示オン  
+1.65.7.1 　ffmpeg80914d(nvenc、intel-qsv対応)とh264_nvenc,h264_qsv用オプション  
