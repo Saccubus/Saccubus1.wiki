@@ -55,11 +55,11 @@ http://www43.atwiki.jp/tdenc/pages/21.html
 
 * MinGW MSYS  
  https://sourceforge.net/projects/mingw/  
- 旧C/C++開発環境
+ C/C++旧開発環境
 
 * MSYS2 MinGW-w64  
  http://msys2.github.io/  
- 現C/C++開発環境
+ C/C++現開発環境
 
 ### 言語学習　参照
  さきゅばすと直接の関係はないけど
