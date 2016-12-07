@@ -18,6 +18,7 @@ https://github.com/orz-/build-ffmpeg-mingw
 * [最初に必ず読んで.txt](https://github.com/Saccubus/Saccubus1.x/blob/master/document_etc/%E6%9C%80%E5%88%9D%E3%81%AB%E5%BF%85%E3%81%9A%E8%AA%AD%E3%82%93%E3%81%A7.txt)に使い方があります。
 
 ### 最近の更新
+1.66.1.2b ffmpegのみ n3.2.2更新　（[ffmpegバイナリーzip](https://github.com/Saccubus/ffmpeg/releases/tag/1.66.1.2b)）  
 1.66.1.2 　ffmpeg n3.2に更新　NVENC API 7.x対応(Pascal GTX 1060,1070,1080以降)  
 1.66.1.1a　auto.bat時のログ出力, http://・・・smid?ref= 形式時のバグ修正  
 1.66.1.1a　キーワード・タグ検索でタイトルの抽出修正  
