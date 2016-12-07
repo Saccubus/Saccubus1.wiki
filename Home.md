@@ -25,7 +25,8 @@ _本ソフトはナンバリングだけは正式名称になったけれど実�
 * バグ報告、要望希望などは [issues](https://github.com/Saccubus/Saccubus1.x/issues) または [2chスレッド](http://potato.2ch.net/test/read.cgi/software/1449586179/) へ
 * 最新版ダウンロードは [LatestRelease](https://github.com/Saccubus/Saccubus1.x/releases/latest) から。（[リリース一覧](https://github.com/Saccubus/Saccubus1.x/releases)）
 *  さきゅばす1.x用のFFmpegビルドメモ（個人レポジトリ）  
-https://github.com/orz-/build-ffmpeg-mingw
+https://github.com/orz-/build-ffmpeg-mingw   
+*  [参考サイト](https://github.com/Saccubus/Saccubus1.x/wiki/%E8%A3%9C%E8%B6%B3Y-%E5%8F%82%E8%80%83%E3%81%AB%E3%81%95%E3%81%9B%E3%81%A6%E9%A0%82%E3%81%84%E3%81%9F%E3%82%B5%E3%82%A4%E3%83%88)
 
 ### [[使い方|使い方 1 一般事項]]
 * [最初に必ず読んで.txt](https://github.com/Saccubus/Saccubus1.x/blob/master/document_etc/%E6%9C%80%E5%88%9D%E3%81%AB%E5%BF%85%E3%81%9A%E8%AA%AD%E3%82%93%E3%81%A7.txt)に使い方があります。
