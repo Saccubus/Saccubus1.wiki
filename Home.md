@@ -13,7 +13,7 @@
 ニコニコ動画(niconicoの動画サービス)用のツールです。  
 niconicoの他のサービス・コンテンツには対応していません。  
 但し、ニコ生のタイムシフト録画されたflvとxmlがあれば  
-「ローカル変換」でコメント付き動画に出来ます。
+「[ローカル変換](https://github.com/Saccubus/Saccubus1.x/wiki/%E8%A3%9C%E8%B6%B31-%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E5%A4%89%E6%8F%9B)」でコメント付き動画に出来ます。
 
 ####   **さきゅばす1.x系**
 _2chスレッド(http://anago.2ch.net/test/read.cgi/software/1235626069/) の３４１氏の 1.22r3 を元に、_  
