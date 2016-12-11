@@ -32,6 +32,12 @@ https://github.com/orz-/build-ffmpeg-mingw
 * [最初に必ず読んで.txt](https://github.com/Saccubus/Saccubus1.x/blob/master/document_etc/%E6%9C%80%E5%88%9D%E3%81%AB%E5%BF%85%E3%81%9A%E8%AA%AD%E3%82%93%E3%81%A7.txt)に使い方があります。
 
 ### 最近の更新
+1.66.2.8　 FFmpeg3.2.2 に更新  
+1.66.2.8　 リクエスト履歴にマイリスト履歴を追加  
+1.66.2.8　 dmcからのflv(avc+aac)をダウンロード後にmp4コンテナに自動変換(issue #31)  
+1.66.2.8　 項目表示をパネル単位で非表示切り替え可能。アクションメニューに追加  
+1.66.2.8　 economy時、変換後動画にもlow_追加　(issue#32)  
+1.66.2.8　 保存変換出力ファイル名置換マクロ追加  
 1.66.1.2b (ffmpeg n3.2.2更新)　（[ffmpegバイナリーzip](https://github.com/Saccubus/ffmpeg/releases/tag/1.66.1.2b)）  
 1.66.1.2 　ffmpeg n3.2に更新　NVENC API 7.x対応(Pascal GTX 1060,1070,1080以降)  
 1.66.1.1a　auto.bat時のログ出力, http://・・・smid?ref= 形式時のバグ修正  
@@ -39,8 +45,3 @@ https://github.com/orz-/build-ffmpeg-mingw
 1.66.1.0 　dmc(S)ダウンロード修正,既定で有効  
 1.66.0.9 　dmcサーバ動画ダウンロード少し高速化(再)  
 1.65.8.5 　dmcサーバ動画対応  
-1.65.7.8 　ログインチェックボタン追加  
-1.65.7.8 　メニュー項目にLatestRelease更新追加  
-1.65.7.8 　SaveThumbinfoMetadata=trueの時thumbInfoデータをメタデータ<description>として埋め込む(暫定)  
-1.65.7.1 　実行中にログview表示オン  
-1.65.7.1 　ffmpeg80914d(nvenc、intel-qsv対応)とh264_nvenc,h264_qsv用オプション  
