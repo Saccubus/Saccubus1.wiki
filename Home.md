@@ -32,6 +32,7 @@ https://github.com/orz-/build-ffmpeg-mingw
 * [最初に必ず読んで.txt](https://github.com/Saccubus/Saccubus1.x/blob/master/document_etc/%E6%9C%80%E5%88%9D%E3%81%AB%E5%BF%85%E3%81%9A%E8%AA%AD%E3%82%93%E3%81%A7.txt)に使い方があります。
 
 ### 最近の更新
+1.66.2.11　変換動画low_追加とファイル名マクロバグ修正追加  
 1.66.2.8　 FFmpeg3.2.2 に更新  
 1.66.2.8　 リクエスト履歴にマイリスト履歴を追加  
 1.66.2.8　 dmcからのflv(avc+aac)をダウンロード後にmp4コンテナに自動変換(issue #31)  
