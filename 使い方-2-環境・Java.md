@@ -39,10 +39,9 @@
 　　Windows8スタイルUIではIEとのブラウザ共有は出来ませんでした。Chromeは不可です。  
 　　Windows10でEdge(Spartan)とのブラウザ共有は不可、IE11は可能です。  
 
-### ●注意(ver1.65.3.3)
+### ●注意(ver1.66.2.16)
  * 本Revの人柱用レベルは前Rev.と同じくらいです。
- * 配布形態　　ffmpeg79097h同梱版
+ * 配布形態　　ffmpeg3.2.2同梱版
  * 本Rev.は確定版SDLライブラリ（2012/11/02版）を同梱しています。（binフォルダ内） 
- * 本Rev.はffmpeg 21400用optionファイルを削除しました。
- * optionFFAAC（79097h用 2016/03/20版）optionFDev（実験用 2015/03/08版）を同梱。
+ * optionFFAAC（80914d用 2016/07/07版）optionFDev（実験用 2015/03/08版）を同梱。
 
