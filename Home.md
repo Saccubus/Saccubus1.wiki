@@ -32,6 +32,8 @@ https://github.com/orz-/build-ffmpeg-mingw
 * [最初に必ず読んで.txt](https://github.com/Saccubus/Saccubus1.x/blob/master/document_etc/%E6%9C%80%E5%88%9D%E3%81%AB%E5%BF%85%E3%81%9A%E8%AA%AD%E3%82%93%E3%81%A7.txt)に使い方があります。
 
 ### 最近の更新
+1.66.2.16　表示コメント数超過時「新しいコメントを無視する」(issue #35)  
+1.66.2.16　一般アカウントのdmcアクセス修正(issue #34)  
 1.66.2.11　変換動画low_追加とファイル名マクロバグ修正追加  
 1.66.2.8　 FFmpeg3.2.2 に更新  
 1.66.2.8　 リクエスト履歴にマイリスト履歴を追加  
@@ -43,6 +45,4 @@ https://github.com/orz-/build-ffmpeg-mingw
 1.66.1.2 　ffmpeg n3.2に更新　NVENC API 7.x対応(Pascal GTX 1060,1070,1080以降)  
 1.66.1.1a　auto.bat時のログ出力, http://・・・smid?ref= 形式時のバグ修正  
 1.66.1.1a　キーワード・タグ検索でタイトルの抽出修正  
-1.66.1.0 　dmc(S)ダウンロード修正,既定で有効  
-1.66.0.9 　dmcサーバ動画ダウンロード少し高速化(再)  
-1.65.8.5 　dmcサーバ動画対応  
+1.66.1.0 　dmc(S)ダウンロード修正,既定で有効
