@@ -32,6 +32,7 @@ https://github.com/orz-/build-ffmpeg-mingw
 * [最初に必ず読んで.txt](https://github.com/Saccubus/Saccubus1.x/blob/master/document_etc/%E6%9C%80%E5%88%9D%E3%81%AB%E5%BF%85%E3%81%9A%E8%AA%AD%E3%82%93%E3%81%A7.txt)に使い方があります。
 
 ### 最近の更新
+1.66.3.11　vhook(nicovideoE.dll)バグ修正  
 1.66.3.10　メタデータ設定追加  
 1.66.3.08　3.01から個別変換ボタンが効かなくなっていたバグ修正  
 1.66.3.05　html5β版の視聴ページ対応(smile,dmc,threadkey,投稿者フィルター)  
