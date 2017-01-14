@@ -32,7 +32,7 @@ https://github.com/orz-/build-ffmpeg-mingw
 * [最初に必ず読んで.txt](https://github.com/Saccubus/Saccubus1.x/blob/master/document_etc/%E6%9C%80%E5%88%9D%E3%81%AB%E5%BF%85%E3%81%9A%E8%AA%AD%E3%82%93%E3%81%A7.txt)に使い方があります。
 
 ### recent_update  
-[最近の更新](https://github.com/Saccubus/Saccubus1.x/wiki#recent_update)  
+[最近の更新](https://github.com/Saccubus/Saccubus1.x/wiki#recent_update)←リンク  
 1.67.1.12　コメント行送り量指定(issue #39)  
 1.67.1.10　コメントオフエリア指定追加(issue #37)  
 1.67.1.08　ニコスコメントの保存＋@ボタンで@置換の組み合わせ対応  
