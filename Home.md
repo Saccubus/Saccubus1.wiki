@@ -32,7 +32,7 @@ https://github.com/orz-/build-ffmpeg-mingw
 * [最初に必ず読んで.txt](https://github.com/Saccubus/Saccubus1.x/blob/master/document_etc/%E6%9C%80%E5%88%9D%E3%81%AB%E5%BF%85%E3%81%9A%E8%AA%AD%E3%82%93%E3%81%A7.txt)に使い方があります。
 
 ### recent_update  
-[最近の更新](https://github.com/Saccubus/Saccubus1.x/wiki#recent_update)←リンク  
+[最近の更新](https://github.com/Saccubus/Saccubus1.x/wiki#recent_update)←bookmark用リンク  
 1.67.1.18 waybackkeyとuserkeyの競合バグ修正   
 1.67.1.17 追加モードバグ修正, 過去ログ日時自動設定追加   
 1.67.1.16 新Saccubus2風影を修正→saccubus2風影v2に名前変更   
