@@ -33,6 +33,12 @@ https://github.com/orz-/build-ffmpeg-mingw
 
 ### recent_update  
 [最近の更新](https://github.com/Saccubus/Saccubus1.x/wiki#recent_update)←bookmark用リンク  
+1.67.1.24 -vfフィルターに@でvhextの位置を指定,@=倍率でコメントの時間を倍率制御する。  
+1.67.1.23 複数行,運営コメ簡易変更後にNG適用する。  
+1.67.1.22 managerInfoの表示不具合修正  
+1.67.1.21 errmarkをデフォルトで消す。追加モードに-errmark=1で表示  
+1.67.1.20 複数行の場合の影描画の処理高速化 (issue #49), 影描画(途中で変換が止まる)バグ修正  
+1.67.1.19 Stopwatch変更(timerスレッド化)  
 1.67.1.18 waybackkeyとuserkeyの競合バグ修正   
 1.67.1.17 追加モードバグ修正, 過去ログ日時自動設定追加   
 1.67.1.16 新Saccubus2風影を修正→saccubus2風影v2に名前変更   
