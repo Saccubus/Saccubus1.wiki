@@ -1,5 +1,5 @@
 # さきゅばす1.x　Wiki　へようこそ！
-**【ニコニコ】コメント付動画作成ツールさきゅばす1系のリポジトリです。**
+**【ニコニコ】コメント付動画作成ツールさきゅばす1系のリポジトリです。**  
 　1系改造版 1.x系 1.xx系 1.x改造版 は全て同じ意味・同じレポジトリです。  
 　NicoBrowser拡張1.4.4 いんきゅばすv1 [いんきゅばすv2](https://ja.osdn.net/projects/coroid/wiki/Inqubus)は別レポジトリです。  
 　1系 1.x系 は公式の旧バージョンも含みます。語が統一されていません。
@@ -24,7 +24,7 @@ _本ソフトはナンバリングだけは正式名称になったけれど実�
 ### リンク
 * バグ報告、要望希望などは [issues](https://github.com/Saccubus/Saccubus1.x/issues) または [2chスレッド](http://potato.2ch.net/test/read.cgi/software/1449586179/) へ
 * 最新版ダウンロードは [LatestRelease](https://github.com/Saccubus/Saccubus1.x/releases/latest) から。（[リリース一覧](https://github.com/Saccubus/Saccubus1.x/releases)）
-*  さきゅばす1.x用のFFmpegビルドメモ（個人レポジトリ）
+*  さきゅばす1.x用のFFmpegビルドメモ（個人レポジトリ）  
 https://github.com/orz-/build-ffmpeg-mingw
 *  [参考サイト](https://github.com/Saccubus/Saccubus1.x/wiki/%E8%A3%9C%E8%B6%B3Y-%E5%8F%82%E8%80%83%E3%81%AB%E3%81%95%E3%81%9B%E3%81%A6%E9%A0%82%E3%81%84%E3%81%9F%E3%82%B5%E3%82%A4%E3%83%88)
 
