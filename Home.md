@@ -51,6 +51,8 @@ https://github.com/orz-/build-ffmpeg-mingw
 1.67.1.19 Stopwatch変更(timerスレッド化)  
 1.67.1.18 waybackkeyとuserkeyの競合バグ修正
 
+#### ffmpeg for Saccubus1.xx
+　ffmpeg3.2.4　<https://github.com/Saccubus/ffmpeg/releases/tag/1.67.2.11b>
 
 #### TIPS ####
 
