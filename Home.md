@@ -33,6 +33,7 @@ https://github.com/orz-/build-ffmpeg-mingw
 
 ### recent_update
 [最近の更新](https://github.com/Saccubus/Saccubus1.x/wiki#recent_update)←bookmark用リンク  
+1.67.2.11 バグ修正  
 1.67.2.10 オプションファイルの最小最大解像度最小fpsの指定を変更  
 1.67.2.09 状況表示のスクロール量 、ログ出力修正  
 1.67.2.08 オプションファイルで最小最大解像度,最低FPSを指定可能(issue #52,#7)  
