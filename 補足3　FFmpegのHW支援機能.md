@@ -38,7 +38,7 @@ _NVENC, QSVはthreading機能無いが `-threads 0`を指定しても大丈夫�
 ### 1380964938(sm9マイメモ)を512x384コメント付きエンコード比較  
 Windows10 64bit core-i7 6700k (skylake) NVIDIA GTX TITANX  
 配布オプション　PC_640x384アス比共通による 
-変換時間	
+変換時間  
 　libx264　　　1分55秒　　66MB  
 　NVENC　　　1分40秒　　60MB  
 　QSV　　　　1分36秒　　62MB  
