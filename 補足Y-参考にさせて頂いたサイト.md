@@ -34,7 +34,7 @@
 * commentart @ウィキ  
  http://www37.atwiki.jp/commentart/
 
-* ニコニコ動画研究所**(今も更新されている)**  
+* ニコニコ動画研究所 **(今も更新されている)**  
   http://looooooooop.blog35.fc2.com/  
 　現在のブログ http://nico-lab.net/
 
