@@ -33,6 +33,11 @@ https://github.com/orz-/build-ffmpeg-mingw
 
 ### recent_update
 [最近の更新](https://github.com/Saccubus/Saccubus1.x/wiki#recent_update)←bookmark用リンク  
+1.67.3.13 Html5コメントモード対応,自動html5切替え,バグ修正(1.67.3.01-)  
+1.67.3.11 細字チェックボックス追加  
+1.67.3.09 自動html5切替え時の影既定の設定  
+1.67.2.18 ファイル名マクロから記号の全角化及び全角記号を削除したマクロ追加。  
+1.67.2.12-17 threadkey取得,Json解析,リサイズ,複数行の高さ,padオプション,/replaceのduration設定など不具合修正  
 1.67.2.11 バグ修正  
 1.67.2.10 オプションファイルの最小最大解像度最小fpsの指定を変更  
 1.67.2.09 状況表示のスクロール量 、ログ出力修正  
@@ -44,12 +49,6 @@ https://github.com/orz-/build-ffmpeg-mingw
 1.67.2.03 nakaとue,shitaコメントレイヤー順の変更制御(issue #50)  
 1.67.2.02 コメント表示タイミング・衝突判定変更追加(issue #38,issue #54)  
 1.67.1.24 -vfフィルターに@でvhextの位置を指定,@=倍率でコメントの時間を倍率制御する。  
-1.67.1.23 複数行,運営コメ簡易変更後にNG適用する。  
-1.67.1.22 managerInfoの表示不具合修正  
-1.67.1.21 errmarkをデフォルトで消す。追加モードに-errmark=1で表示  
-1.67.1.20 複数行の場合の影描画の処理高速化 (issue #49), 影描画(途中で変換が止まる)バグ修正  
-1.67.1.19 Stopwatch変更(timerスレッド化)  
-1.67.1.18 waybackkeyとuserkeyの競合バグ修正
 
 #### ffmpeg for Saccubus1.xx
 　ffmpeg3.2.4　<https://github.com/Saccubus/ffmpeg/releases/tag/1.67.2.11b>
