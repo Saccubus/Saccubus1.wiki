@@ -72,6 +72,10 @@ http://www43.atwiki.jp/tdenc/pages/21.html
  http://wisdom.sakura.ne.jp/programming/java/index.html  
  (Javaの学習で)
 
+* Javaアプリケーション作成講座  
+http://www.wisdomsoft.jp/558.html  
+ (Java Swingの学習で  _追加忘れ_ )
+
 * Javaメモ目次(Hishidama's Java Memo) - Java  
  http://www.ne.jp/asahi/hishidama/home/tech/java/  
  (Javaで不明な点を参考に)
