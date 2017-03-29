@@ -6,9 +6,6 @@
   *  コミュニティ動画 thread_id getthumbinfo不可 getflv可  
 　動画：getflvから、 コメント：getflvからthread_id  　thumbinfoはsm番号を逆引き
 
-  *  「動画通報」リンク(watchページ内) 逆引き用　
-  *  違反動画の通報ページ allegation/sm番号　(要login)
-
   *  マイメモリ　コミュニティ動画と同じ
 
   *  チャネル動画 so番号 getthumbinfo可 getflv不可  
@@ -21,7 +18,8 @@
  ext.nicovideo.jp/api/getthumbinfo/
 
   *  getflv ログイン後にアクセス可能  
-
+  *  「動画通報」リンク(watchページ内) 逆引き用　
+  *  違反動画の通報ページ allegation/sm番号　(要login)
 
 ###  新エンコード(dmcサーバ)について
 
