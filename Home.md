@@ -39,7 +39,7 @@ https://github.com/orz-/build-ffmpeg-mingw
 1.67.4.02 ファイルサイズチェックチェック追加 #55  
 1.67.4.01 Tipsメニュー追加  
 1.67.3.16 Html5でsmileInfoのVideoUrl間違い  
-1.67.3.17 変換中画像SDLウインドウにファイル名を表示Windowに　#62  
+1.67.3.17 変換中画像のSDLウインドウにファイル名を表示　#62  
 1.67.3.13-15 誤字,document,SwingのEDT対策,FFmpegComboBoxModel修正  
 1.67.3.13 Html5コメントモード対応,自動html5切替え,バグ修正(1.67.3.01-)  
 1.67.3.11 細字チェックボックス追加  
