@@ -33,6 +33,7 @@ https://github.com/orz-/build-ffmpeg-mingw
 
 ### recent_update
 [最近の更新](https://github.com/Saccubus/Saccubus1.x/wiki#recent_update)←bookmark用リンク  
+1.67.4.12　dmcダウンロード、ログイン処理バグ修正  
 1.67.4.10 dmc動画判定ミス修正  
 1.67.4.09 エラーリストにタイトル追加,終了時エラーリスト保存設定  
 1.67.4.08 2017/4/1以後？のJson情報変更対応他,バグ修正  
