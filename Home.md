@@ -33,6 +33,8 @@ https://github.com/orz-/build-ffmpeg-mingw
 
 ### recent_update
 [最近の更新](https://github.com/Saccubus/Saccubus1.x/wiki#recent_update)←bookmark用リンク  
+1.67.4.21　html5投稿者フィルター修正  
+1.67.4.20　html5ダウンロード修正  
 1.67.4.12　dmcダウンロード、ログイン処理バグ修正  
 1.67.4.10 dmc動画判定ミス修正  
 1.67.4.09 エラーリストにタイトル追加,終了時エラーリスト保存設定  
@@ -46,9 +48,6 @@ https://github.com/orz-/build-ffmpeg-mingw
 1.67.3.13 Html5コメントモード対応,自動html5切替え,バグ修正(1.67.3.01-)  
 1.67.3.11 細字チェックボックス追加  
 1.67.3.09 自動html5切替え時の影既定の設定  
-1.67.2.18 ファイル名マクロから記号の全角化及び全角記号を削除したマクロ追加。  
-1.67.2.12-17 threadkey取得,Json解析,リサイズ,複数行の高さ,padオプション,/replaceのduration設定など不具合修正  
-1.67.2.11 バグ修正  
 
 #### ffmpeg for Saccubus1.xx
 　ffmpeg3.2.4　<https://github.com/Saccubus/ffmpeg/releases/tag/1.67.2.11b>
