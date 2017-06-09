@@ -50,7 +50,8 @@ https://github.com/orz-/build-ffmpeg-mingw
 1.67.3.09 自動html5切替え時の影既定の設定  
 
 #### ffmpeg for Saccubus1.xx
-　ffmpeg3.2.4　<https://github.com/Saccubus/ffmpeg/releases/tag/1.67.2.11b>
+　ffmpeg3.2.4　<https://github.com/Saccubus/ffmpeg/releases/tag/1.67.2.11b>  
+　ffmpeg3.3.2　<https://github.com/Saccubus/ffmpeg/releases/tag/1.67.4.21>
 
 #### TIPS ####
 
