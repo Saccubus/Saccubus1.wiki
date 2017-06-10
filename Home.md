@@ -22,7 +22,7 @@ _また、ニコニコランキングメーカーnicorankから機能を借用�
 _本ソフトはナンバリングだけは正式名称になったけれど実態は改造版です。_  
 
 ### リンク
-* バグ報告、要望希望などは [issues](https://github.com/Saccubus/Saccubus1.x/issues) または [2chスレッド potato](http://potato.2ch.net/test/read.cgi/software/1449586179/)または[2chスレッド egg](http://egg.2ch.net/test/read.cgi/software/1449586179/) へ
+* バグ報告、要望希望などは [issues](https://github.com/Saccubus/Saccubus1.x/issues) または[2chスレッド](http://egg.2ch.net/test/read.cgi/software/1449586179/) へ
 * 最新版ダウンロードは [LatestRelease](https://github.com/Saccubus/Saccubus1.x/releases/latest) から。（[リリース一覧](https://github.com/Saccubus/Saccubus1.x/releases)）
 *  さきゅばす1.x用のFFmpegビルドメモ（個人レポジトリ）  
 https://github.com/orz-/build-ffmpeg-mingw
