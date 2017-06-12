@@ -33,8 +33,13 @@ https://github.com/orz-/build-ffmpeg-mingw
 
 ### recent_update
 [最近の更新](https://github.com/Saccubus/Saccubus1.x/wiki#recent_update)←bookmark用リンク  
-1.67.4.21　html5投稿者フィルター修正  
-1.67.4.20　dmcダウンロード修正  
+1.67.6.04-14 コメントJson使用してコメント表示可能(xmlと併用/単独可能)  
+1.67.6.07 ニコtag解析修正  
+1.67.6.03 設定追加(Add)で変更箇所をファイル出力(issue #46)  
+1.67.6.02 メニュー初期化でメアドとパスをクリアしない。クリアボタン追加。  
+1.67.6.01 saccubus.iniファイル　変換既定修正(issue #66),LogViewでのffmpegコマンド実行修正(issue #65)  
+1.67.4.21　html5投稿者フィルター修正(ownerNGList)  
+1.67.4.20　dmcダウンロード修正(heartbeat_lifetime)  
 1.67.4.12　dmcダウンロード、ログイン処理バグ修正  
 1.67.4.10 dmc動画判定ミス修正  
 1.67.4.09 エラーリストにタイトル追加,終了時エラーリスト保存設定  
@@ -46,8 +51,6 @@ https://github.com/orz-/build-ffmpeg-mingw
 1.67.3.17 変換中画像のSDLウインドウにファイル名を表示　#62  
 1.67.3.13-15 誤字,document,SwingのEDT対策,FFmpegComboBoxModel修正  
 1.67.3.13 Html5コメントモード対応,自動html5切替え,バグ修正(1.67.3.01-)  
-1.67.3.11 細字チェックボックス追加  
-1.67.3.09 自動html5切替え時の影既定の設定  
 
 #### ffmpeg for Saccubus1.xx
 　ffmpeg3.2.4　<https://github.com/Saccubus/ffmpeg/releases/tag/1.67.2.11b>  
