@@ -34,6 +34,7 @@ https://github.com/orz-/build-ffmpeg-mingw
 ### recent_update
 [最近の更新](https://github.com/Saccubus/Saccubus1.x/wiki#recent_update)←bookmark用リンク  
 1.67.6.04-14 コメントJson使用してコメント表示可能(xmlと併用/単独可能)  
+1.67.6.13 読み込み済み動画のsizecheck修正  
 1.67.6.07 ニコtag解析修正  
 1.67.6.03 設定追加(Add)で変更箇所をファイル出力(issue #46)  
 1.67.6.02 メニュー初期化でメアドとパスをクリアしない。クリアボタン追加。  
