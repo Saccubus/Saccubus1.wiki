@@ -53,10 +53,6 @@ https://github.com/orz-/build-ffmpeg-mingw
 1.67.4.04 エコノミーIDリスト出力する #59  
 1.67.4.02 ファイルサイズチェックメニュー追加 #55  
 1.67.4.01 Tipsメニュー追加  
-1.67.3.16 Html5でsmileInfoのVideoUrl間違い  
-1.67.3.17 変換中画像のSDLウインドウにファイル名を表示　#62  
-1.67.3.13-15 誤字,document,SwingのEDT対策,FFmpegComboBoxModel修正  
-1.67.3.13 Html5コメントモード対応,自動html5切替え,バグ修正(1.67.3.01-)  
 
 #### ffmpeg for Saccubus1.xx
 　ffmpeg3.2.4　<https://github.com/Saccubus/ffmpeg/releases/tag/1.67.2.11b>  
