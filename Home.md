@@ -33,6 +33,11 @@ https://github.com/orz-/build-ffmpeg-mingw
 
 ### recent_update
 [最近の更新](https://github.com/Saccubus/Saccubus1.x/wiki#recent_update)←bookmark用リンク  
+1.67.6.18  メニューにさきゅばすフォルダを開く,ヘルプに更新履歴表示を追加。  
+1.67.6.18  コメント表示最小VPOS(時刻)を指定(マイナス時刻コメ非表示などのため)  
+1.67.6.17  Jsonコメント2006年モード(旧コメントモード)修正。  
+1.67.6.16  Json追加モード,コミュニティ過去ログコメント取得修正。  
+1.67.6.15  Jsonコメント追加モードと過去ログアクセス修正。  
 1.67.6.04-14 コメントJson使用してコメント表示可能(xmlと併用/単独可能)  
 1.67.6.13 読み込み済み動画のsizecheck修正  
 1.67.6.07 ニコtag解析修正  
