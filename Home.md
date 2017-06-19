@@ -33,6 +33,7 @@ https://github.com/orz-/build-ffmpeg-mingw
 
 ### recent_update
 [最近の更新](https://github.com/Saccubus/Saccubus1.x/wiki#recent_update)←bookmark用リンク  
+1.67.6.22  xmlがない時Jsonのxml変換を行う  
 1.67.6.20  コミュニティdmc動画のsmileサイズ取得ミス修正。  
 1.67.6.19  dmc動画のsmileサイズ取得ミス修正。  
 1.67.6.18  メニューにさきゅばすフォルダを開く,ヘルプに更新履歴表示を追加。  
