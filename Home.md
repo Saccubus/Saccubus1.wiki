@@ -33,6 +33,9 @@ https://github.com/orz-/build-ffmpeg-mingw
 
 ### recent_update
 [最近の更新](https://github.com/Saccubus/Saccubus1.x/wiki#recent_update)←bookmark用リンク  
+1.67.6.24  ActivityPane状況表示右クリックメニューアイテム削除とコピーIDを追加  
+1.67.6.24  mylistGetterでも時刻表示,login失敗時ステータスのloginメッセージを消す  
+1.67.6.23b  生放送TSの運営コメント秒数指定のデグレード修正  
 1.67.6.23  session Api変更対応  
 1.67.6.22  xmlがない時Jsonのxml変換を行う  
 1.67.6.20  コミュニティdmc動画のsmileサイズ取得ミス修正。  
