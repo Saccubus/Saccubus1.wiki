@@ -33,6 +33,9 @@ https://github.com/orz-/build-ffmpeg-mingw
 
 ### recent_update
 [最近の更新](https://github.com/Saccubus/Saccubus1.x/wiki#recent_update)←bookmark用リンク  
+1.67.6.27 dmc且つエコノミー且つdmc/smile両方保存時のバグ修正(#70)  
+1.67.6.26 右クリックから削除時リストソートが乱れるのを修正,リストエコ表示バグ修正  
+1.67.6.25-26 自動終了設定(仮),メニューバーに表示  
 1.67.6.24  ActivityPane状況表示右クリックメニューアイテム削除とコピーIDを追加  
 1.67.6.24  mylistGetterでも時刻表示,login失敗時ステータスのloginメッセージを消す  
 1.67.6.23b  生放送TSの運営コメント秒数指定のデグレード修正  
@@ -52,14 +55,6 @@ https://github.com/orz-/build-ffmpeg-mingw
 1.67.6.02 メニュー初期化でメアドとパスをクリアしない。クリアボタン追加。  
 1.67.6.01 saccubus.iniファイル　変換既定修正(issue #66),LogViewでのffmpegコマンド実行修正(issue #65)  
 1.67.4.21　html5投稿者フィルター修正(ownerNGList)  
-1.67.4.20　dmcダウンロード修正(heartbeat_lifetime)  
-1.67.4.12　dmcダウンロード、ログイン処理バグ修正  
-1.67.4.10 dmc動画判定ミス修正  
-1.67.4.09 エラーリストにタイトル追加,終了時エラーリスト保存設定  
-1.67.4.08 2017/4/1以後？のJson情報変更対応他,バグ修正  
-1.67.4.04 エコノミーIDリスト出力する #59  
-1.67.4.02 ファイルサイズチェックメニュー追加 #55  
-1.67.4.01 Tipsメニュー追加  
 
 #### ffmpeg for Saccubus1.xx
 　ffmpeg3.2.4　<https://github.com/Saccubus/ffmpeg/releases/tag/1.67.2.11b>  
