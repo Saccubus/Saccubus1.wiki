@@ -33,6 +33,8 @@ https://github.com/orz-/build-ffmpeg-mingw
 
 ### recent_update
 [最近の更新](https://github.com/Saccubus/Saccubus1.x/wiki#recent_update)←bookmark用リンク  
+1.67.6.29 bug fix  
+1.67.6.28 変換中サムネ表示  
 1.67.6.27 dmc且つエコノミー且つdmc/smile両方保存時のバグ修正(#70)  
 1.67.6.26 右クリックから削除時リストソートが乱れるのを修正,リストエコ表示バグ修正  
 1.67.6.25-26 自動終了設定(仮),メニューバーに表示  
