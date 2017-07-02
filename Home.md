@@ -33,6 +33,7 @@ https://github.com/orz-/build-ffmpeg-mingw
 
 ### recent_update
 [最近の更新](https://github.com/Saccubus/Saccubus1.x/wiki#recent_update)←bookmark用リンク  
+1.67.7.01 変換中画像表示のサイズを小画面追加  
 1.67.6.29 bug fix  
 1.67.6.28 変換中サムネ表示  
 1.67.6.27 dmc且つエコノミー且つdmc/smile両方保存時のバグ修正(#70)  
@@ -55,8 +56,7 @@ https://github.com/orz-/build-ffmpeg-mingw
 1.67.6.07 ニコtag解析修正  
 1.67.6.03 設定追加(Add)で変更箇所をファイル出力(issue #46)  
 1.67.6.02 メニュー初期化でメアドとパスをクリアしない。クリアボタン追加。  
-1.67.6.01 saccubus.iniファイル　変換既定修正(issue #66),LogViewでのffmpegコマンド実行修正(issue #65)  
-1.67.4.21　html5投稿者フィルター修正(ownerNGList)  
+1.67.6.01 saccubus.iniファイル　変換既定修正(issue #66),LogViewでのffmpegコマンド実行修正(issue #65)
 
 #### ffmpeg for Saccubus1.xx
 　ffmpeg3.2.4　<https://github.com/Saccubus/ffmpeg/releases/tag/1.67.2.11b>  
