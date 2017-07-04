@@ -62,6 +62,10 @@ https://github.com/orz-/build-ffmpeg-mingw
 　ffmpeg3.2.4　<https://github.com/Saccubus/ffmpeg/releases/tag/1.67.2.11b>  
 　ffmpeg3.3.2　<https://github.com/Saccubus/ffmpeg/releases/tag/1.67.4.21>
 
+#### SDL_gfx.dll Ver 2.0.25
+　[Saccubus1.67.7.01 リリースページ](https://github.com/Saccubus/Saccubus1.x/releases) でダウンロード
+
+
 #### TIPS ####
 
 * コメント表示数を増やすには
