@@ -33,6 +33,7 @@ https://github.com/orz-/build-ffmpeg-mingw
 
 ### recent_update
 [最近の更新](https://github.com/Saccubus/Saccubus1.x/wiki#recent_update)←bookmark用リンク  
+1.67.7.02 ファイル名にUnicodeをそのまま表示する設定  
 1.67.7.01 変換中画像表示のサイズを小画面追加  
 1.67.6.29 bug fix  
 1.67.6.28 変換中サムネ表示  
