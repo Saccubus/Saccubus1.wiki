@@ -33,6 +33,7 @@ https://github.com/orz-/build-ffmpeg-mingw
 
 ### recent_update
 [最近の更新](https://github.com/Saccubus/Saccubus1.x/wiki#recent_update)←bookmark用リンク  
+1.67.7.02u　[ffmpeg3.3.2u](https://github.com/Saccubus/ffmpeg/releases/tag/1.67.7.02u) リリース  
 1.67.7.02 ファイル名にUnicodeをそのまま表示する設定  
 1.67.7.01 変換中画像表示のサイズを小画面追加  
 1.67.6.29 bug fix  
@@ -55,10 +56,11 @@ https://github.com/orz-/build-ffmpeg-mingw
 
 #### ffmpeg for Saccubus1.xx
 　ffmpeg3.2.4　<https://github.com/Saccubus/ffmpeg/releases/tag/1.67.2.11b>  
-　ffmpeg3.3.2　<https://github.com/Saccubus/ffmpeg/releases/tag/1.67.4.21>
+　ffmpeg3.3.2　<https://github.com/Saccubus/ffmpeg/releases/tag/1.67.4.21>  
+　ffmpeg3.3.2u <https://github.com/Saccubus/ffmpeg/releases/tag/1.67.7.02u>
 
 #### SDL_gfx.dll Ver 2.0.25
-　[Saccubus1.67.7.01 リリースページ](https://github.com/Saccubus/Saccubus1.x/releases) でダウンロード
+　[Saccubus1.67.7.01](https://github.com/Saccubus/Saccubus1.x/releases) リリースページでダウンロード
 
 
 #### TIPS ####
