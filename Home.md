@@ -33,7 +33,7 @@ https://github.com/orz-/build-ffmpeg-mingw
 
 ### recent_update
 [最近の更新](https://github.com/Saccubus/Saccubus1.x/wiki#recent_update)←bookmark用リンク  
-1.67.7.10 flashページアクセス用のクッキー追加。  
+1.67.7.10 _flashページアクセス用のクッキー追加。_ (niconico仕様変更2017/07/13)  
 1.67.7.02u　[ffmpeg3.3.2u](https://github.com/Saccubus/ffmpeg/releases/tag/1.67.7.02u) リリース  
 1.67.7.02 ファイル名にUnicodeをそのまま表示する設定  
 1.67.7.01 変換中画像表示のサイズを小画面追加  
@@ -45,7 +45,7 @@ https://github.com/orz-/build-ffmpeg-mingw
 1.67.6.24  ActivityPane状況表示右クリックメニューアイテム削除とコピーIDを追加  
 1.67.6.24  mylistGetterでも時刻表示,login失敗時ステータスのloginメッセージを消す  
 1.67.6.23b  生放送TSの運営コメント秒数指定のデグレード修正  
-1.67.6.23  session Api変更対応
+1.67.6.23  _session Api変更対応_ (niconico仕様変更2017/06/20)
 
 #### ffmpeg for Saccubus1.xx
 　ffmpeg3.2.4　<https://github.com/Saccubus/ffmpeg/releases/tag/1.67.2.11b>  
