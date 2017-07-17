@@ -33,6 +33,7 @@ https://github.com/orz-/build-ffmpeg-mingw
 
 ### recent_update
 [最近の更新](https://github.com/Saccubus/Saccubus1.x/wiki#recent_update)←bookmark用リンク  
+1.67.7.11 FFmpeg3.2以降のDLL探索パス設定修正  
 1.67.7.10 _flashページアクセス用のクッキー追加。_ (niconico仕様変更2017/07/13)  
 1.67.7.02u　[ffmpeg3.3.2u](https://github.com/Saccubus/ffmpeg/releases/tag/1.67.7.02u) リリース  
 1.67.7.02 ファイル名にUnicodeをそのまま表示する設定  
