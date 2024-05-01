@@ -1,5 +1,7 @@
 ### □動作環境
-    Windows XP/7/8/8.1/10 desktop　（多分Vistaも動くはず）
+    Windows XP/7/8/8.1/10/11 desktop　（多分Vistaも動くはず）
+
+**※WindowsXP/7では表示されない絵文字が多いのでWindows10/11をおすすめいたします**   
 
 ### ●対応Javaバージョン
  Javaランタイム Java8 JRE8 または JDK1.8が必要です。  
@@ -7,8 +9,9 @@
   Java7 - JRE7 と JDK1.7はPublicUpdate終了のため非推奨。  
   JRE6 JDK1.6 JRE5 JDK1.5はテストしていません。  
   　<http://java.com/ja/>  
-  からインストールして下さい。通常は32bit版です。  
-  64bit版をダウンロードするには説明を読んで従って下さい。
+  からインストールして下さい。~~通常は32bit版です。  
+  64bit版をダウンロードするには説明を読んで従って下さい。~~   
+  **Java8 64bit版で問題ないです**   
 
 ### ◆Javaのパスの設定(参考)
 　auto.batやdebug.batを実行するにはjava.exeがPathに設定されていることが必要です。  
