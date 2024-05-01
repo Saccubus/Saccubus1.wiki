@@ -1,4 +1,6 @@
 # 「さきゅばす」自動変換バッチファイル
+### Java8 update411 以降ではさきゅばすを起動した際に必ずjavaコンソールが表示されます(おそらく仕様？)
+### auto.batやdebug.bat(や独自のバッチファイル)を使用している場合はバッチの中の ```java.exe``` を ```javaw.exe``` に変更してください。   
 メモ帳などで編集してダブルクリックで実行するWindowsのbatファイルです。  
 batファイルの注釈行は文頭が rem か \:で始まる行です。  
 (　\:は本来はgotoジャンプラベル指定ですが　)  
@@ -59,8 +61,8 @@ autoから始まる英数字にして動画をtxtに記述してください。
 auto.batとは違う使い方もできます。  
 
 　①基本の使い方  
-　　(1)　　java -jar Saccubus.jar Mail@address.com password 動画ID 日時 追加オプション  
-　　(2)　　java -jar Saccubus.jar Mail@address.com password auto 日時 追加オプション   
+　　(1)　　javaw -jar Saccubus.jar Mail@address.com password 動画ID 日時 追加オプション  
+　　(2)　　javaw -jar Saccubus.jar Mail@address.com password auto 日時 追加オプション   
 　　　(2)の場合はauto.txtに動画IDリストを指定 並列実行可能  
 　　auto.batの場合　%CMD% sm9999 "2009/7/7 7:7"  
 　　　日時は省略可能、現在の場合は0を指定  
